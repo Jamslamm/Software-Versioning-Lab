@@ -1,10 +1,13 @@
 # Software-Versioning-Lab
 
 Name: Justine Amiel D. Lacerna
+
 Class: CPE106L-4_B4
 
 Laboratory Title: Software Relevant Tools, Standards, and Code Versioning using Github
+
 Learning Outcomes:
+
 1.Identify software development tools and standards used in software projects. 
 2.Create and manage a GitHub repository. 
 3.Apply Git version control commands. 
